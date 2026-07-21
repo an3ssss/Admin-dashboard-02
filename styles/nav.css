@@ -1,0 +1,60 @@
+nav {
+
+    position: fixed;
+    top: 60px;
+    left: 0px;
+    bottom: 0px;
+    width: 250px;
+    border-right: solid 1px grey;
+
+    p {
+        font-size: 10px;
+        margin: 20px 0px 5px 10px;
+    }
+
+    div {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0px 10px;
+
+        button {
+
+            height: 30px;
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            border-radius: 5px;
+            border: none;
+            color: var(--icon-color);
+            background-color: var(--bg-color);
+            box-shadow: var(--icon-btn-shadow);
+            transition: all 0.2s;
+
+            svg {
+                width: 22px;
+                height: 22px;
+            }
+
+        }
+        
+        button:active {
+            scale: 0.99;
+        }
+
+    }
+
+}
+
+.account {
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    height: 80px;
+    width: 230px;
+    background-color: lightgreen;
+    border-top: solid 1px grey;
+}

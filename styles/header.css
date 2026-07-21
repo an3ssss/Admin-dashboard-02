@@ -1,0 +1,155 @@
+header {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    border-bottom: solid 1px grey;
+    z-index: 100;
+    overflow: hidden;
+    backdrop-filter: blur(8px);
+}
+
+.glass {
+    background: rgba(255,255,255,.08);
+    border: 2px solid transparent;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, .6), 0 16px 32px rgba(0, 0, 0, .5);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px) saturate(100%);
+    -webkit-backdrop-filter: blur(15px) saturate(100%);
+    outline: 0;
+    transition: all 0.2s;
+}
+
+.header-div-01 {
+
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    div {
+
+        height: 40px;
+        width: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+
+        div {
+
+            width: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            svg {
+                background-color: var(--main-color);
+                height: 30px;
+                width: 30px;
+                padding: 5px;
+                border-radius: 10px;
+            }
+
+        }
+
+        p {
+            flex: 1;
+            text-align: center;
+        }
+
+    }
+
+}
+
+.header-div-02 {
+
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    div {
+
+        background-color: blue;
+        flex: 1;
+        margin: 0px 350px 0px 20px;
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        height: 40px;
+        overflow: hidden;
+        border: none;
+        border-radius: 15px;
+        background-color: var(--bg-color);
+        box-shadow: var(--icon-btn-shadow);
+        transition: all 0.2s;
+        opacity: 0.8;
+
+        button {
+
+            height: 40px;
+            width: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: none;
+            background-color: transparent;
+
+            svg {
+                width: 50px;
+                fill: var(--icon-color);
+            }
+        
+        }
+
+        input {
+            flex: 1;
+            border: none;
+            outline: none;
+            background-color: transparent;
+            color: var(--icon-color);
+        }
+
+        input:focus {
+            outline: none;
+        }
+
+    }
+
+}
+
+.header-div-03 {
+
+    width: 250px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        border: none;
+        background-color: transparent;
+        box-shadow: var(--icon-btn-shadow);
+        transition: all 0.2s;
+    }
+
+    button:active {
+        scale: 0.95;
+    }
+
+}
+
+.icon {
+    fill: var(--icon-color);
+    transition: all 0.2s;
+}
